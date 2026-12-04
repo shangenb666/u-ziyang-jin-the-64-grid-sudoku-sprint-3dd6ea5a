@@ -1,0 +1,8 @@
+# make.fun kit (downloaded bundle, not part of the entry)
+u-ziyang-jin-the-64-grid-sudoku-sprint-3dd6ea5a-kit/
+# Local scratch output and test artifacts
+out/
+*.out
+sample.txt
+__pycache__/
+*.pyc
